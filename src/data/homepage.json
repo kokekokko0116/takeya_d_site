@@ -1,0 +1,142 @@
+{
+  "page_title": "タケヤ電機株式会社",
+  "meta_description": "香川県の地域密着型家電販売店。家電からリフォームまで、お客様の\"運命の1台\"をお届けします。創業70周年。",
+  "hero": {
+    "title": "運命の1台、届けます。",
+    "subtitle": "家電からリフォームまで、あなたの暮らしに寄り添う",
+    "catchphrase": "熱意を込めてやろう！やれば熱意が湧いてくる。",
+    "cta_text": "サービスを見る",
+    "cta_link": "/services",
+    "background_image": "/image/home/hero_main.png"
+  },
+  "introduction": {
+    "title": "これがタケヤデンキ",
+    "description": "1949年の創業以来、地域の皆様と共に歩んできました。単に商品を売るのではなく、お客様一人ひとりに最適な「運命の1台」をお届けすることが私たちの使命です。",
+    "stats": [
+      {
+        "number": 70,
+        "unit": "周年",
+        "label": "創業からの年数"
+      },
+      {
+        "number": 4,
+        "unit": "店舗",
+        "label": "香川県内の拠点"
+      },
+      {
+        "number": 4000,
+        "unit": "名",
+        "label": "年間イベント来場者"
+      }
+    ]
+  },
+  "services": {
+    "title": "サービス",
+    "subtitle": "お客様の暮らしを支える3つの柱",
+    "items": [
+      {
+        "id": "about",
+        "title": "これがタケヤデンキ",
+        "description": "運命の1台を届ける私たちの営業方針",
+        "icon": "heart",
+        "link": "/services/about",
+        "image": "/images/services/about.jpg"
+      },
+      {
+        "id": "challenge",
+        "title": "タケヤデンキの挑戦",
+        "description": "お客様との絆を大切にする取り組み",
+        "icon": "people",
+        "link": "/services/challenge",
+        "image": "/images/services/challenge.jpg"
+      },
+      {
+        "id": "unique",
+        "title": "独自サービス",
+        "description": "安心の訪問サポートと6つの無料サービス",
+        "icon": "support",
+        "link": "/services/unique",
+        "image": "/images/services/unique.jpg"
+      }
+    ]
+  },
+  "stores": {
+    "title": "店舗情報",
+    "subtitle": "香川県内4店舗でお待ちしております",
+    "cta_text": "すべての店舗を見る",
+    "cta_link": "/stores",
+    "featured_stores": [
+      {
+        "id": "yashima",
+        "name": "屋島店",
+        "address": "香川県高松市春日町",
+        "tel": "087-843-7744",
+        "image": "/image/stores/yashima/shop.jpg",
+        "link": "/stores/yashima"
+      },
+      {
+        "id": "ougimachi",
+        "name": "高松扇町店",
+        "address": "香川県高松市扇町",
+        "tel": "087-851-3161",
+        "image": "/image/stores/ougimachi/shop.jpg",
+        "link": "/stores/ougimachi"
+      },
+      {
+        "id": "shido",
+        "name": "さぬき志度店",
+        "address": "香川県さぬき市志度",
+        "tel": "087-894-6688",
+        "image": "/image/stores/shido/shop.jpg",
+        "link": "/stores/shido"
+      },
+      {
+        "id": "miki",
+        "name": "さぬき三木店",
+        "address": "香川県木田郡三木町",
+        "tel": "087-898-3933",
+        "image": "/image/stores/miki/shop.jpg",
+        "link": "/stores/miki"
+      }
+    ]
+  },
+  "news": {
+    "title": "お知らせ・イベント",
+    "subtitle": "最新情報をお届けします",
+    "cta_text": "すべてのお知らせを見る",
+    "cta_link": "/news",
+    "recent_news": [
+      {
+        "date": "2019-07-01",
+        "category": "お知らせ",
+        "title": "当社は創業70周年を迎えました",
+        "link": "/news/70th-anniversary"
+      }
+    ]
+  },
+  "recruit": {
+    "title": "採用情報",
+    "description": "熱意を持って働ける仲間を募集しています",
+    "catchphrase": "楽しんで仕事をするがすべての原点",
+    "cta_text": "採用情報を見る",
+    "cta_link": "/recruit",
+    "background_image": "/images/recruit/team.jpg"
+  },
+  "cta": {
+    "title": "お気軽にお問い合わせください",
+    "description": "商品のご相談から修理まで、どんなことでもお気軽にご連絡ください。",
+    "primary_cta": {
+      "text": "お問い合わせ",
+      "link": "/contact"
+    },
+    "secondary_cta": {
+      "text": "店舗を探す",
+      "link": "/stores"
+    },
+    "phone": {
+      "label": "お電話でのお問い合わせ",
+      "number": "087-843-7744",
+      "note": "屋島店（営業時間: 10:00〜19:00 / 定休日: 水曜日）"
+    }
+  }
+}

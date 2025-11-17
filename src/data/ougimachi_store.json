@@ -1,0 +1,89 @@
+{
+  "page_title": "高松扇町店",
+  "store_name": "高松扇町店",
+  "staff": [
+    {
+      "name": "梶本 貴之",
+      "image": "/image/stores/ougimachi/kajimoto.jpg",
+      "joined_date": "1989/03/23",
+      "hometown": "高松市国分寺町",
+      "hobbies": ["温泉巡り", "車", "ロードバイク"],
+      "certifications": [
+        "総合家電アドバイザー",
+        "福祉住環境コーディネーター（2級）"
+      ],
+      "message": "若いつもりがいつの間にやら社内でも古株になってしまいました。これからも地域の皆様に必要とされるお店、人間であり続けるよう努力してまいります。何でもお気軽にご相談下さい。"
+    },
+    {
+      "name": "鈴木 慎二郎",
+      "image": "/image/stores/ougimachi/suzuki.jpg",
+      "joined_date": "2009/09/22",
+      "hometown": "高松市三谷町",
+      "hobbies": ["釣り", "ソフトボール"],
+      "certifications": [
+        "総合家電アドバイザー"
+      ],
+      "message": "お客様の笑顔が「元気の素」です！お客様の笑顔の為に僕も笑顔で頑張ります！お気軽にお声掛けください。持ち前の元気で大きな声でご対応させていただきます。"
+    },
+    {
+      "name": "尾崎 勝昭",
+      "image": "/image/stores/ougimachi/ozaki.jpg",
+      "joined_date": "2013/05/01",
+      "hometown": "高松市西春日町",
+      "hobbies": ["ネットサーフィン", "海外ドラマ"],
+      "certifications": [],
+      "message": "来ていただいたお客様のお話をきちんとお聞ききして、気になられている事・お困りの事を解決し、お客様が笑顔になっていただくために一生懸命がんばります！今年の目標はインドアを脱出して活動的な趣味を作ることです！社内では若手です。"
+    },
+    {
+      "name": "富永 則定",
+      "image": "/image/stores/ougimachi/tominaga.jpg",
+      "joined_date": "2016/10/21",
+      "hometown": "高松市福岡町",
+      "hobbies": ["野球", "旅行", "LIVE（ミュージックフェスなど）", "サッカー観戦", "スノボー", "買い物"],
+      "certifications": [],
+      "message": "私は今までたくさんの経験をしてきました。その中でも、今の仕事はすごく人の為になる仕事だと思っています。今後もたくさんの経験を積んで一つでも多くの資格を取得し、お客様に最高の提案が出来るようになります。"
+    },
+    {
+      "name": "森実 和子",
+      "image": "/image/stores/ougimachi/morizane.jpg",
+      "joined_date": "2011/08/01",
+      "hometown": "愛媛県四国中央市",
+      "hobbies": ["スポーツ観戦"],
+      "certifications": [],
+      "message": "私のモットーは、「明るく笑顔」です。商品で悩んでいるお客様に喜んで満足してもらえたら私自身も嬉しい気持ちになります。これからも初心を忘れずに人との出会いを大切にしていきます。"
+    },
+    {
+      "name": "荒木 智恵",
+      "image": "/image/stores/ougimachi/araki.jpg",
+      "joined_date": "2014/07/07",
+      "hometown": "坂出市江尻町",
+      "hobbies": ["音楽鑑賞", "お菓子作り", "カラオケ", "絵を描くこと", "パズルゲーム"],
+      "certifications": [],
+      "message": "お家の電化製品は、ほとんど女性が使います。主婦目線、女性目線でお客様に使いやすいその人にあった商品を勧めていきます。「一期一会」を大切に、後悔のないようにその出会いに感謝して、人に接していきます。"
+    },
+    {
+      "name": "時本 昌明",
+      "image": "/image/stores/ougimachi/tokimoto.jpg",
+      "joined_date": "1990/03/22",
+      "hometown": "高松市牟礼町",
+      "hobbies": ["日曜大工"],
+      "certifications": [
+        "総合家電アドバイザー",
+        "電気工事士（第1種）",
+        "給水装置工事主任技術者"
+      ],
+      "message": "毎日すべての皆様が笑顔いっぱいでいられるように親切、丁寧をモットーに対応させていただきます。今後は癒しを与えられる存在になりたいと願っています。"
+    },
+    {
+      "name": "久岡 翔",
+      "image": "/image/stores/ougimachi/hisaoka.jpg",
+      "joined_date": "2019/11/01",
+      "hometown": "",
+      "hobbies": [],
+      "certifications": [
+        "電気工事士（第2種）"
+      ],
+      "message": ""
+    }
+  ]
+}

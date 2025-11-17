@@ -1,0 +1,14 @@
+{
+  "page_title": "店舗物件募集",
+  "target_area": "香川県内",
+  "location_requirements": {
+    "property_types": ["商業施設", "店舗", "事務所"],
+    "planned_building_size": "約100㎡以上"
+  },
+  "contract_conditions": ["賃貸", "売買"],
+  "gallery_images": [
+    "/images/property/store1.jpg",
+    "/images/property/store2.jpg",
+    "/images/property/store3.jpg"
+  ]
+}

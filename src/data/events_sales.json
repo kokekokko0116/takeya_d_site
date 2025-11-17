@@ -1,0 +1,139 @@
+{
+  "page_title": "イベント・セール",
+  "description": "当社ではエディオンのDMセールと連動した大型セールを年4回開催しています。DMによる上得意様へのご案内と合わせて、各店にてセールイベントも行っています。",
+  "annual_events": [
+    {
+      "month": 4,
+      "month_name": "4月",
+      "events": []
+    },
+    {
+      "month": 5,
+      "month_name": "5月",
+      "events": [
+        {
+          "event_name": "住宅リフォーム展示会（各社ショールーム）",
+          "description": "主要メーカーとのタイアップによる展示会を開催。メーカーの全面協力により安心してご覧いただけます。いつもの担当がご案内します。"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "month_name": "6月",
+      "events": [
+        {
+          "event_name": "夏の上得意セール",
+          "period": "6月中旬〜"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "month_name": "7月",
+      "events": [
+        {
+          "event_name": "七夕祭り"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "month_name": "8月",
+      "events": []
+    },
+    {
+      "month": 9,
+      "month_name": "9月",
+      "events": [
+        {
+          "event_name": "決算セール",
+          "period": "9月中旬〜"
+        },
+        {
+          "event_name": "住宅リフォーム展示会（各社ショールーム）"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "month_name": "10月",
+      "events": []
+    },
+    {
+      "month": 11,
+      "month_name": "11月",
+      "events": [
+        {
+          "event_name": "冬の上得意セール",
+          "period": "11月中旬〜"
+        },
+        {
+          "event_name": "お得意様特別ご招待会（サンメッセ香川）",
+          "frequency": "毎年1回",
+          "description": "1998年よりスタートした年に1度のメインイベント。毎年約1,000組のお客様にご来場いただいています。会場限定のお得な商品も多数あり。ガラガラ抽選会やイベント企画などお楽しみ企画が盛りだくさん！"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "month_name": "12月",
+      "events": []
+    },
+    {
+      "month": 1,
+      "month_name": "1月",
+      "events": [
+        {
+          "event_name": "新春イベント"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "month_name": "2月",
+      "events": [
+        {
+          "event_name": "住宅リフォーム展示会（各社ショールーム）"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "month_name": "3月",
+      "events": [
+        {
+          "event_name": "決算セール",
+          "period": "3月中旬〜"
+        },
+        {
+          "event_name": "決算お買得会"
+        }
+      ]
+    }
+  ],
+  "major_sales": [
+    {
+      "name": "夏の上得意セール",
+      "period": "6月中旬〜"
+    },
+    {
+      "name": "決算セール",
+      "period": "9月中旬〜"
+    },
+    {
+      "name": "冬の上得意セール",
+      "period": "11月中旬〜"
+    },
+    {
+      "name": "決算セール",
+      "period": "3月中旬〜"
+    }
+  ],
+  "recurring_events": [
+    {
+      "name": "住宅リフォーム展示会（各社ショールーム）",
+      "months": [5, 9, 2],
+      "description": "主要メーカーとのタイアップによる展示会を開催。メーカーの全面協力により安心してご覧いただけます。いつもの担当がご案内します。"
+    }
+  ]
+}

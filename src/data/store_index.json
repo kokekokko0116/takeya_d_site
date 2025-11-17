@@ -1,0 +1,36 @@
+{
+  "page_title": "店舗一覧",
+  "stores": [
+    {
+      "name": "屋島店",
+      "tel": "087-843-7744",
+      "fax": "087-843-0824",
+      "business_hours": "AM10:00〜PM7:00",
+      "regular_holiday": "水曜日"
+    },
+    {
+      "name": "高松扇町店",
+      "tel": "087-851-3161",
+      "fax": "087-851-3143",
+      "business_hours": "AM10:00〜PM7:00",
+      "regular_holiday": "水曜日"
+    },
+    {
+      "name": "さぬき志度店",
+      "tel": "087-894-6688",
+      "fax": "087-894-6553",
+      "business_hours": "AM10:00〜PM7:00",
+      "regular_holiday": "水曜日"
+    },
+    {
+      "name": "さぬき三木店",
+      "tel": "087-898-3933",
+      "fax": "087-898-5717",
+      "business_hours": "AM10:00〜PM7:00",
+      "regular_holiday": "水曜日"
+    },
+    {
+      "name": "技術サービス部"
+    }
+  ]
+}

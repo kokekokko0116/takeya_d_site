@@ -1,0 +1,60 @@
+{
+  "page_title": "お知らせ・イベント",
+  "news": [
+    {
+      "id": "1",
+      "date": "2019-07-01",
+      "category": "お知らせ",
+      "title": "当社は創業70周年を迎えました",
+      "excerpt": "1949年の創業から70年。地域の皆様に支えられ、タケヤ電機は成長してまいりました。これからもお客様の「運命の1台」をお届けするため、スタッフ一同、より一層努力してまいります。",
+      "image": "/images/news/70th.jpg",
+      "link": "/news/70th-anniversary"
+    },
+    {
+      "id": "2",
+      "date": "2024-11-15",
+      "category": "イベント",
+      "title": "お得意様特別ご招待会を開催いたします",
+      "excerpt": "毎年恒例のお得意様特別ご招待会を11月に開催いたします。会場限定のお得な商品も多数ご用意しております。",
+      "image": "/images/news/invitation.jpg",
+      "link": "/news/invitation"
+    },
+    {
+      "id": "3",
+      "date": "2024-09-10",
+      "category": "セール",
+      "title": "決算セール開催中",
+      "excerpt": "9月中旬より決算セールを開催しております。家電からリフォームまで、お得な商品が勢揃いです。",
+      "image": "/images/news/sale.jpg",
+      "link": "/news/sale"
+    },
+    {
+      "id": "4",
+      "date": "2024-06-20",
+      "category": "イベント",
+      "title": "夏の上得意セール開催",
+      "excerpt": "6月中旬より夏の上得意セールを開催いたします。エアコンや冷蔵庫など、夏の必需品がお得に購入できます。",
+      "image": "/images/news/summer-sale.jpg",
+      "link": "/news/summer-sale"
+    },
+    {
+      "id": "5",
+      "date": "2024-05-15",
+      "category": "イベント",
+      "title": "住宅リフォーム展示会を開催",
+      "excerpt": "主要メーカーとのタイアップによる展示会を開催いたします。メーカーの全面協力により安心してご覧いただけます。",
+      "image": "/images/news/remodel.jpg",
+      "link": "/news/remodel"
+    },
+    {
+      "id": "6",
+      "date": "2024-03-25",
+      "category": "セール",
+      "title": "決算お買得会開催中",
+      "excerpt": "3月の決算お買得会を開催しております。春の新生活に必要な家電がお得に購入できます。",
+      "image": "/images/news/spring-sale.jpg",
+      "link": "/news/spring-sale"
+    }
+  ]
+}
+

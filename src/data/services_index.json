@@ -1,0 +1,63 @@
+{
+  "page_title": "商品・サービス",
+  "meta_description": "タケヤ電機の3つのサービス。運命の1台を届ける営業方針、お客様との絆を大切にする挑戦、安心の訪問サポート。",
+  "hero": {
+    "title": "お客様の暮らしを支える",
+    "subtitle": "3つのサービス",
+    "background_image": "/images/services/hero.jpg"
+  },
+  "introduction": {
+    "title": "タケヤデンキのサービス",
+    "description": "私たちは単に家電を販売するだけではありません。お客様一人ひとりのライフスタイルに寄り添い、最適な商品とサービスをご提案します。家電からリフォームまで、暮らしのあらゆるシーンでお役に立ちたいと考えています。"
+  },
+  "services": [
+    {
+      "id": "about",
+      "title": "これがタケヤデンキ",
+      "subtitle": "営業方針",
+      "catchphrase": "運命の1台、届けます。",
+      "description": "まだ知らなかった魅力ある1台。これからの毎日を変えてくれる特別な1台。しっかりした商品知識と工事技術を備えた私たちがお届けするのは、お客様の出会うべき\"運命の1台\"なのです。",
+      "link": "/services/about",
+      "image": "/images/services/about-main.jpg",
+      "highlights": [
+        "家電からリフォームまで幅広い対応",
+        "お客様宅への訪問サービス",
+        "年間4,000名が来場するご招待イベント"
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "タケヤデンキの挑戦",
+      "subtitle": "お客様との関係づくり",
+      "catchphrase": "「こんにちは」から始まる関係",
+      "description": "いつも名前で呼んでいる担当者がいて、顔を見ただけでお客様の名前がわかる。ふらっと立ち寄って世間話をしたり、気軽にちょっとした相談をしたり。私たちが目指すのはそういうお店です。",
+      "link": "/services/challenge",
+      "image": "/images/services/challenge-main.jpg",
+      "highlights": [
+        "顔の見える関係づくり",
+        "気軽に相談できる雰囲気",
+        "熱意を持った社員教育"
+      ]
+    },
+    {
+      "id": "unique",
+      "title": "独自サービス",
+      "subtitle": "安心のサポート体制",
+      "catchphrase": "6つの無料サービス",
+      "description": "電話一本でいつもの担当者がお伺いします。パソコン相談会、訪問点検、商品貸出、デジカメ教室、テレビ移設、電球交換など、お客様の「困った」に応える無料サービスを提供しています。",
+      "link": "/services/unique",
+      "image": "/images/services/unique-main.jpg",
+      "highlights": [
+        "無料パソコン相談会（月1回開催）",
+        "無料訪問点検（エアコン・水回り等）",
+        "話題の家電お試しサービス"
+      ]
+    }
+  ],
+  "cta": {
+    "title": "サービスについてのご相談",
+    "description": "各サービスの詳細やご不明な点がございましたら、お気軽にお問い合わせください。",
+    "button_text": "お問い合わせ",
+    "button_link": "/contact"
+  }
+}
